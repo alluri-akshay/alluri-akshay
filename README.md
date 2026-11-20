@@ -80,7 +80,7 @@
 ### 💼 Experience
 
 #### **Software Developer** • [SuperCommands](https://supercommands.com/)
-*May 2026 – Present | Remote*
+*May 2026 – Oct 2026 | Remote*
 
 - **Application Interfaces:** Designed and implemented reusable React components and client-side automation for a productivity platform.
 - **Browser Integrations:** Connected storage, runtime messaging, tab management, and background service workers using Chrome Extension APIs.
