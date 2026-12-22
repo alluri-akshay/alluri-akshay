@@ -1,28 +1,19 @@
 <div align="center">
 
-# Hi, I'm Akshay Alluri 👋
+<img src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0f172a,100:1e293b&text=Akshay%20Alluri&fontSize=44&fontColor=f8fafc&fontAlignY=42&desc=Software%20Developer%20%7C%20B.Tech%20CSE%202026&descSize=17&descColor=94a3b8&descAlignY=72&section=header" width="100%" alt="Akshay Alluri - Software Developer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Developer+%7C+2026+CSE+Graduate;React+%26+TypeScript+Frontend+Builder;Chrome+Extensions+%26+Browser+Automation;Open+to+Full-Time+Opportunities)](https://git.io/typing-svg)
+<br />
 
-**Software Developer · Frontend & Browser Extension Builder**  
-📍 Rajahmundry, India · 🟢 **Open to Full-Time Roles & Internships**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=460&height=34&lines=Software+Developer;React+%26+TypeScript+Developer;Open+to+Full-Time+Opportunities" alt="Software Developer" />
 
-<p align="center">
-  <a href="mailto:alluriakshay878@gmail.com">
-    <img src="https://img.shields.io/badge/Open_to_Work-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work" />
-  </a>
-  <a href="https://alluri-akshay.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/sri-akshay-satya-srinivas-alluri" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:alluriakshay878@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/alluriakshay878" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
-  </a>
+<p>📍 Rajahmundry, India &nbsp;·&nbsp; 🟢 <strong>Open to Full-Time Roles</strong></p>
+
+<p>
+  <a href="mailto:alluriakshay878@gmail.com"><img src="https://img.shields.io/badge/Open_to_Work-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work" /></a>&nbsp;
+  <a href="https://alluri-akshay.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-334155?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sri-akshay-satya-srinivas-alluri" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:alluriakshay878@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://www.hackerrank.com/profile/alluriakshay878" target="_blank"><img src="https://img.shields.io/badge/HackerRank-1F2937?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank" /></a>
 </p>
 
 </div>
@@ -40,18 +31,10 @@
 ### Organizations
 
 <p>
-  <a href="https://github.com/supercommands" target="_blank">
-    <img src="https://img.shields.io/badge/%40supercommands-24292F?style=flat-square&logo=github&logoColor=white" alt="@supercommands" />
-  </a>
-  <a href="https://github.com/CareerNexus-Platform" target="_blank">
-    <img src="https://img.shields.io/badge/%40CareerNexus--Platform-24292F?style=flat-square&logo=github&logoColor=white" alt="@CareerNexus-Platform" />
-  </a>
-  <a href="https://github.com/IntelliAgents-AutoAuth" target="_blank">
-    <img src="https://img.shields.io/badge/%40IntelliAgents--AutoAuth-24292F?style=flat-square&logo=github&logoColor=white" alt="@IntelliAgents-AutoAuth" />
-  </a>
-  <a href="https://github.com/taskbot-dev" target="_blank">
-    <img src="https://img.shields.io/badge/%40taskbot--dev-24292F?style=flat-square&logo=github&logoColor=white" alt="@taskbot-dev" />
-  </a>
+  <a href="https://github.com/supercommands" target="_blank"><img src="https://img.shields.io/badge/%40supercommands-24292F?style=flat-square&logo=github&logoColor=white" alt="@supercommands" /></a>&nbsp;
+  <a href="https://github.com/CareerNexus-Platform" target="_blank"><img src="https://img.shields.io/badge/%40CareerNexus--Platform-24292F?style=flat-square&logo=github&logoColor=white" alt="@CareerNexus-Platform" /></a>&nbsp;
+  <a href="https://github.com/IntelliAgents-AutoAuth" target="_blank"><img src="https://img.shields.io/badge/%40IntelliAgents--AutoAuth-24292F?style=flat-square&logo=github&logoColor=white" alt="@IntelliAgents-AutoAuth" /></a>&nbsp;
+  <a href="https://github.com/taskbot-dev" target="_blank"><img src="https://img.shields.io/badge/%40taskbot--dev-24292F?style=flat-square&logo=github&logoColor=white" alt="@taskbot-dev" /></a>
 </p>
 
 ---
