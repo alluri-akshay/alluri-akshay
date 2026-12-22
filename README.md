@@ -37,6 +37,23 @@
 - 🎯 **Problem Solving:** Regularly practicing DSA and SQL on LeetCode and HackerRank.
 - 📫 **Reach me:** [alluriakshay878@gmail.com](mailto:alluriakshay878@gmail.com)
 
+### Organizations
+
+<p>
+  <a href="https://github.com/supercommands" target="_blank">
+    <img src="https://img.shields.io/badge/%40supercommands-24292F?style=flat-square&logo=github&logoColor=white" alt="@supercommands" />
+  </a>
+  <a href="https://github.com/CareerNexus-Platform" target="_blank">
+    <img src="https://img.shields.io/badge/%40CareerNexus--Platform-24292F?style=flat-square&logo=github&logoColor=white" alt="@CareerNexus-Platform" />
+  </a>
+  <a href="https://github.com/IntelliAgents-AutoAuth" target="_blank">
+    <img src="https://img.shields.io/badge/%40IntelliAgents--AutoAuth-24292F?style=flat-square&logo=github&logoColor=white" alt="@IntelliAgents-AutoAuth" />
+  </a>
+  <a href="https://github.com/taskbot-dev" target="_blank">
+    <img src="https://img.shields.io/badge/%40taskbot--dev-24292F?style=flat-square&logo=github&logoColor=white" alt="@taskbot-dev" />
+  </a>
+</p>
+
 ---
 
 ### Tech Stack
