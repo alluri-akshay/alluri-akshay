@@ -83,6 +83,18 @@
 
 ---
 
+### Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alluri-akshay/alluri-akshay/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alluri-akshay/alluri-akshay/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/alluri-akshay/alluri-akshay/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+---
+
 <div align="center">
   <sub>Actively looking for entry-level <strong>Software Developer & Frontend</strong> opportunities — reach out via <a href="mailto:alluriakshay878@gmail.com">Email</a> or <a href="https://www.linkedin.com/in/sri-akshay-satya-srinivas-alluri">LinkedIn</a>!</sub>
 </div>
