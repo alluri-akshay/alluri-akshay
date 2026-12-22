@@ -2,12 +2,15 @@
 
 # Hi, I'm Akshay Alluri 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Developer;React+%26+TypeScript+Frontend+Engineer;Chrome+Extensions+%26+Browser+Automation)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Developer+%7C+2026+CSE+Graduate;React+%26+TypeScript+Frontend+Builder;Chrome+Extensions+%26+Browser+Automation;Open+to+Full-Time+Opportunities)](https://git.io/typing-svg)
 
-**B.Tech Computer Science Engineer (2026)** · **Frontend & Browser Extension Developer**  
-📍 Rajahmundry, India · 💼 Open to Software Developer / Frontend roles
+**Software Developer · Frontend & Browser Extension Builder**  
+📍 Rajahmundry, India · 🟢 **Open to Full-Time Roles & Internships**
 
 <p align="center">
+  <a href="mailto:alluriakshay878@gmail.com">
+    <img src="https://img.shields.io/badge/Open_to_Work-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work" />
+  </a>
   <a href="https://alluri-akshay.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
@@ -16,9 +19,6 @@
   </a>
   <a href="mailto:alluriakshay878@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://leetcode.com/u/alluriakshay/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://www.hackerrank.com/profile/alluriakshay878" target="_blank">
     <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
@@ -31,10 +31,10 @@
 
 ### About Me
 
-- 💻 **Previously:** Software Developer Intern at [SuperCommands](https://supercommands.com/) (*May 2026 – Nov 2026*), building reusable React interfaces and Chrome Extension integrations.
+- 💻 **Internship Experience:** Software Developer Intern at [SuperCommands](https://supercommands.com/) (*May 2026 – Nov 2026*), building reusable React interfaces and Chrome Extension integrations.
 - 🎓 **Education:** B.Tech in Computer Science and Engineering — **Pragati Engineering College** (*2022 – 2026*, CGPA `7.88`).
 - 🛠️ **Focus:** Responsive, accessible web applications, component architecture, and browser automation with React, TypeScript, and modern JavaScript.
-- 🎯 **Problem Solving:** Regularly practicing DSA and SQL on LeetCode and HackerRank.
+- 💼 **Open to Opportunities:** 2026 fresher actively seeking entry-level **Software Developer / Frontend Developer** roles (remote, hybrid, or on-site).
 - 📫 **Reach me:** [alluriakshay878@gmail.com](mailto:alluriakshay878@gmail.com)
 
 ### Organizations
@@ -101,5 +101,5 @@
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by — feel free to explore the repositories or reach out to collaborate!</sub>
+  <sub>Actively looking for entry-level <strong>Software Developer & Frontend</strong> opportunities — reach out via <a href="mailto:alluriakshay878@gmail.com">Email</a> or <a href="https://www.linkedin.com/in/sri-akshay-satya-srinivas-alluri">LinkedIn</a>!</sub>
 </div>
