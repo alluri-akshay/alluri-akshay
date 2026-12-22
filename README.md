@@ -1,26 +1,21 @@
-# Hi there, I'm Akshay Alluri 👋
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;React+%26+Browser+Automation+Specialist;Building+Modern+Web+Applications)](https://git.io/typing-svg)
+# Hi, I'm Akshay Alluri 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Developer;React+%26+TypeScript+Frontend+Engineer;Chrome+Extensions+%26+Browser+Automation)](https://git.io/typing-svg)
+
+**B.Tech Computer Science Engineer (2026)** · **Frontend & Browser Extension Developer**  
+📍 Rajahmundry, India · 💼 Open to Software Developer / Frontend roles
 
 <p align="center">
-  <strong>Software Developer @ SuperCommands</strong> • <strong>Computer Science Engineer</strong> • <strong>Frontend & Browser Extension Builder</strong>
-</p>
-
-<p align="center">
-  📍 Rajahmundry, India &nbsp;|&nbsp; 
-  💼 Open to exciting opportunities &nbsp;|&nbsp; 
-  🌐 <a href="https://alluri-akshay.vercel.app/">Portfolio</a>
-</p>
-
-<!-- Social Badges -->
-<p align="center">
+  <a href="https://alluri-akshay.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/sri-akshay-satya-srinivas-alluri" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:alluriakshay878@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:alluriakshay878@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://leetcode.com/u/alluriakshay/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
@@ -28,88 +23,66 @@
   <a href="https://www.hackerrank.com/profile/alluriakshay878" target="_blank">
     <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
   </a>
-  <a href="https://github.com/alluri-akshay" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
 </p>
 
 </div>
 
 ---
 
-### 🚀 About Me
+### About Me
 
-- 💻 **Currently working as:** Software Developer at **SuperCommands**, engineering reusable React interfaces and browser automation tools.
-- 🎓 **Education:** B.Tech in Computer Science and Engineering from **Pragati Engineering College** (2022 – 2026).
-- 🛠️ **Core Focus:** Building high-performance, accessible web applications and Chrome extensions with modern React and JavaScript/TypeScript ecosystems.
-- 🎯 **Problem Solving:** Actively practicing algorithms on LeetCode and HackerRank.
-- 📫 **How to reach me:** [alluriakshay878@gmail.com](mailto:alluriakshay878@gmail.com) 
-
----
-
-### 🛠️ Tech Stack & Skills
-
-#### **Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-#### **Frontend Frameworks & Libraries**
-![React.js](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white)
-
-#### **Browser Extension & Automation**
-![Chrome Extension APIs](https://img.shields.io/badge/Chrome_Extension_APIs-4285F4?style=flat-square&logo=google-chrome&logoColor=white)
-![Service Workers](https://img.shields.io/badge/Service_Workers-FF6F00?style=flat-square&logo=pwa&logoColor=white)
-![Chrome Storage & localStorage](https://img.shields.io/badge/Browser_Storage-333333?style=flat-square&logo=databricks&logoColor=white)
-
-#### **Tools, Bundlers & Deployment**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+- 💻 **Previously:** Software Developer Intern at [SuperCommands](https://supercommands.com/) (*May 2026 – Nov 2026*), building reusable React interfaces and Chrome Extension integrations.
+- 🎓 **Education:** B.Tech in Computer Science and Engineering — **Pragati Engineering College** (*2022 – 2026*, CGPA `7.88`).
+- 🛠️ **Focus:** Responsive, accessible web applications, component architecture, and browser automation with React, TypeScript, and modern JavaScript.
+- 🎯 **Problem Solving:** Regularly practicing DSA and SQL on LeetCode and HackerRank.
+- 📫 **Reach me:** [alluriakshay878@gmail.com](mailto:alluriakshay878@gmail.com)
 
 ---
 
-### 💼 Experience
+### Tech Stack
 
-#### **Software Developer** • [SuperCommands](https://supercommands.com/)
-*May 2026 – Oct 2026 | Remote*
-
-- **Application Interfaces:** Designed and implemented reusable React components and client-side automation for a productivity platform.
-- **Browser Integrations:** Connected storage, runtime messaging, tab management, and background service workers using Chrome Extension APIs.
-- **Team Collaboration:** Active participant in team code reviews, product architecture discussions, and continuous integration via GitHub workflows.
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) |
+| **Browser & APIs** | ![Chrome Extensions](https://img.shields.io/badge/Chrome_Extension_APIs-4285F4?style=flat-square&logo=googlechrome&logoColor=white) ![Service Workers](https://img.shields.io/badge/Service_Workers-FF6F00?style=flat-square&logo=pwa&logoColor=white) ![Browser Storage](https://img.shields.io/badge/Chrome_Storage_%26_localStorage-334155?style=flat-square) |
+| **Tools & Cloud** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
 
 ---
 
-### 🌟 Featured Projects
+### Experience
 
-| Project | Description | Tech Stack | Links |
+#### Software Developer Intern · [SuperCommands](https://supercommands.com/)
+*May 2026 – Nov 2026 · Remote*
+
+- **Application Interfaces:** Designed and built reusable React components and client-side automation workflows for a browser productivity platform.
+- **Chrome Integrations:** Integrated `chrome.storage`, runtime messaging, tab management, and background service workers using Chrome Extension APIs.
+- **Engineering Workflow:** Contributed to architecture discussions, pull request code reviews, and GitHub CI/CD workflows.
+
+---
+
+### Featured Projects
+
+| Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Career Nexus** | Comprehensive placement-management platform featuring tailored role-based dashboards connecting students, TPO officers, and recruiters. | `React.js` `Tailwind CSS` `Role-based UI` | [📁 Repo](https://github.com/CareerNexus-Platform/CareerNexus-Frontend) • [🌐 Live Demo](https://carrernexus-c413a.web.app/) |
-| **Auto Auth** | Healthcare workflow automation frontend with multi-step authorization forms, automated data prefill, real-time validation, and intuitive submission feedback. | `React.js` `Form Validation` `State Management` | [📁 Repo](https://github.com/IntelliAgents-AutoAuth/frontend) |
-| **Burger Hut** | A responsive food-ordering web application featuring dynamic menu browsing, persistent client-side cart (`localStorage`), and client-side routing. | `React.js` `React Router` `localStorage` `Vercel` | [📁 Repo](https://github.com/alluri-akshay/Burger-Hut) • [🌐 Live Demo](https://burger-hut-evgk.vercel.app/) |
+| **Career Nexus** | Campus placement-management platform with role-based dashboards for students, TPO officers, recruiters, and admins, plus coding assessments. | `React 19` `Tailwind CSS` `Spring Boot` `PostgreSQL` | [Frontend](https://github.com/CareerNexus-Platform/CareerNexus-Frontend) · [Backend](https://github.com/CareerNexus-Platform/CareerNexus-Backend) · [Live Demo](https://careernexusio.vercel.app/) |
+| **Auto Auth** | Healthcare prior-authorization workflow dashboard featuring EHR prefill, multi-step forms, AI-assisted gap analysis, and real-time case status tracking. | `React 19` `Tailwind CSS` `Framer Motion` `FastAPI` | [Frontend](https://github.com/IntelliAgents-AutoAuth/frontend) · [Backend](https://github.com/IntelliAgents-AutoAuth/backend) |
+| **Developer Portfolio** | Personal portfolio site featuring interactive project case studies, responsive layouts, accessible motion preferences, and SEO metadata. | `React 19` `TypeScript` `Vite` `Cloudflare Workers` | [Repo](https://github.com/alluri-akshay/portfolio) · [Live Site](https://alluri-akshay.vercel.app/) |
+| **Burger Hut** | Responsive food-ordering web app with dietary filters, persistent `localStorage` cart, clean routing, and a local Node.js demo API + admin view. | `React 19` `React Router` `Tailwind CSS` `Node.js` | [Repo](https://github.com/alluri-akshay/BurgerHut) · [Live Demo](https://burgerhut-gamma.vercel.app/) |
+| **Fake News Detection** | Django web application using deep learning ensemble models to classify news articles with word-level linguistic highlighting, prediction history, and admin monitoring. | `Python` `Django` `TensorFlow` `Keras` | [Repo](https://github.com/alluri-akshay/FAKE-NEWS) |
 
 ---
 
-### 📜 Education & Certifications
+### Education & Certifications
 
-- 🎓 **B.Tech in Computer Science and Engineering** — Pragati Engineering College (*2022 – 2026*) • **CGPA: 7.88**
-- 🎓 **Intermediate (MPC)** — Narayana Junior College (*2020 – 2022*) • **79%**
-- 🎓 **Secondary School (SSC)** — Vivekananda Public School (*2020*) • **94%**
-- 🏅 **Java Certification** — Infosys Springboard
+- 🎓 **B.Tech in Computer Science and Engineering** — Pragati Engineering College (*2022 – 2026*) · **CGPA: 7.88**
+- 🏅 **SAP Joule Studio Developer** — SAP
 - 🏅 **Salesforce Certified AI Associate** — Salesforce
+- 🏅 **Java Certification** — Infosys Springboard
 - 🏅 **SQL (Intermediate)** — HackerRank
 
 ---
 
 <div align="center">
-  <sub>Designed & Developed by Akshay Alluri • Let's build something great together!</sub>
+  <sub>Thanks for stopping by — feel free to explore the repositories or reach out to collaborate!</sub>
 </div>
-
