@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0f172a,100:1e293b&text=Alluri%20Akshay&fontSize=44&fontColor=f8fafc&fontAlignY=42&desc=Software%20Developer%20%7C%20B.Tech%20CSE%202026&descSize=17&descColor=94a3b8&descAlignY=72&section=header" width="100%" alt="Alluri Akshay - Software Developer" />
+<img src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0f172a,100:1e293b&text=Alluri%20Sri%20Akshay%20Satya%20Srinivas&fontSize=32&fontColor=f8fafc&fontAlignY=42&desc=Software%20Developer%20%7C%20B.Tech%20CSE%202026&descSize=17&descColor=94a3b8&descAlignY=72&section=header" width="100%" alt="Alluri Sri Akshay Satya Srinivas - Software Developer" />
 
 <br />
 
@@ -22,7 +22,7 @@
 
 ### About Me
 
-- 👋 **Hi, I'm Alluri Akshay** (full name: **Alluri Sri Akshay Satya Srinivas**), a Software Developer based in Rajahmundry, India.
+- 👋 **Hi, I'm Alluri Sri Akshay Satya Srinivas** (known as **Alluri Akshay**), a Software Developer based in Rajahmundry, India.
 - 💻 **Internship Experience:** Software Developer Intern at [SuperCommands](https://supercommands.com/) (*May 2026 – Nov 2026*), building reusable React interfaces and Chrome Extension integrations.
 - 🎓 **Education:** B.Tech in Computer Science and Engineering — **Pragati Engineering College** (*2022 – 2026*, CGPA `7.88`).
 - 🛠️ **Focus:** Responsive, accessible web applications, component architecture, and browser automation with React, TypeScript, and modern JavaScript.
