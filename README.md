@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0f172a,100:1e293b&text=Akshay%20Alluri&fontSize=44&fontColor=f8fafc&fontAlignY=42&desc=Software%20Developer%20%7C%20B.Tech%20CSE%202026&descSize=17&descColor=94a3b8&descAlignY=72&section=header" width="100%" alt="Akshay Alluri - Software Developer" />
+<img src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0f172a,100:1e293b&text=Alluri%20Akshay&fontSize=44&fontColor=f8fafc&fontAlignY=42&desc=Software%20Developer%20%7C%20B.Tech%20CSE%202026&descSize=17&descColor=94a3b8&descAlignY=72&section=header" width="100%" alt="Alluri Akshay - Software Developer" />
+
+<h1>Alluri Akshay</h1>
+
+<p><strong>Alluri Sri Akshay Satya Srinivas</strong></p>
 
 <br />
 
@@ -22,6 +26,7 @@
 
 ### About Me
 
+- 👋 **Hi, I'm Alluri Akshay** (full name: **Alluri Sri Akshay Satya Srinivas**), a Software Developer based in Rajahmundry, India.
 - 💻 **Internship Experience:** Software Developer Intern at [SuperCommands](https://supercommands.com/) (*May 2026 – Nov 2026*), building reusable React interfaces and Chrome Extension integrations.
 - 🎓 **Education:** B.Tech in Computer Science and Engineering — **Pragati Engineering College** (*2022 – 2026*, CGPA `7.88`).
 - 🛠️ **Focus:** Responsive, accessible web applications, component architecture, and browser automation with React, TypeScript, and modern JavaScript.
@@ -67,9 +72,9 @@
 | :--- | :--- | :--- | :--- |
 | **Career Nexus** | Campus placement-management platform with role-based dashboards for students, TPO officers, recruiters, and admins, plus coding assessments. | `React 19` `Tailwind CSS` `Spring Boot` `PostgreSQL` | [Frontend](https://github.com/CareerNexus-Platform/CareerNexus-Frontend) · [Backend](https://github.com/CareerNexus-Platform/CareerNexus-Backend) · [Live Demo](https://careernexusio.vercel.app/) |
 | **Auto Auth** | Healthcare prior-authorization workflow dashboard featuring EHR prefill, multi-step forms, AI-assisted gap analysis, and real-time case status tracking. | `React 19` `Tailwind CSS` `Framer Motion` `FastAPI` | [Frontend](https://github.com/IntelliAgents-AutoAuth/frontend) · [Backend](https://github.com/IntelliAgents-AutoAuth/backend) |
-| **Developer Portfolio** | Personal portfolio site featuring interactive project case studies, responsive layouts, accessible motion preferences, and SEO metadata. | `React 19` `TypeScript` `Vite` `Cloudflare Workers` | [Repo](https://github.com/alluri-akshay/portfolio) · [Live Site](https://alluri-akshay.vercel.app/) |
+| **Developer Portfolio** | Personal portfolio site featuring interactive project case studies, responsive layouts, accessible motion preferences, and SEO metadata. | `React 19` `TypeScript` `Vite` `Cloudflare Workers` | [Repo](https://github.com/alluri-akshay/Portfolio) · [Live Site](https://alluri-akshay.vercel.app/) |
 | **Burger Hut** | Responsive food-ordering web app with dietary filters, persistent `localStorage` cart, clean routing, and a local Node.js demo API + admin view. | `React 19` `React Router` `Tailwind CSS` `Node.js` | [Repo](https://github.com/alluri-akshay/BurgerHut) · [Live Demo](https://burgerhut-gamma.vercel.app/) |
-| **Fake News Detection** | Django web application using deep learning ensemble models to classify news articles with word-level linguistic highlighting, prediction history, and admin monitoring. | `Python` `Django` `TensorFlow` `Keras` | [Repo](https://github.com/alluri-akshay/FAKE-NEWS) |
+| **Fake News Detection** | Django web application using deep learning ensemble models to classify news articles with word-level linguistic highlighting, prediction history, and admin monitoring. | `Python` `Django` `TensorFlow` `Keras` | [Repo](https://github.com/alluri-akshay/Fake-News) |
 
 ---
 
