@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0f172a,100:1e293b&text=Alluri%20Akshay&fontSize=44&fontColor=f8fafc&fontAlignY=42&desc=Software%20Developer%20%7C%20B.Tech%20CSE%202026&descSize=17&descColor=94a3b8&descAlignY=72&section=header" width="100%" alt="Alluri Akshay - Software Developer" />
 
-<h1>Alluri Akshay</h1>
-
-<p><strong>Alluri Sri Akshay Satya Srinivas</strong></p>
-
 <br />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=460&height=34&lines=Software+Developer;React+%26+TypeScript+Developer;Open+to+Full-Time+Opportunities" alt="Software Developer" />
