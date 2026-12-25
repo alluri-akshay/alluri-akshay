@@ -10,7 +10,7 @@
 
 <p>
   <a href="mailto:alluriakshay878@gmail.com"><img src="https://img.shields.io/badge/Open_to_Work-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work" /></a>&nbsp;
-  <a href="https://alluri-akshay.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-334155?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://alluriakshay.me/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-334155?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/sri-akshay-satya-srinivas-alluri" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:alluriakshay878@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
   <a href="https://www.hackerrank.com/profile/alluriakshay878" target="_blank"><img src="https://img.shields.io/badge/HackerRank-1F2937?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank" /></a>
@@ -68,7 +68,7 @@
 | :--- | :--- | :--- | :--- |
 | **Career Nexus** | Campus placement-management platform with role-based dashboards for students, TPO officers, recruiters, and admins, plus coding assessments. | `React 19` `Tailwind CSS` `Spring Boot` `PostgreSQL` | [Frontend](https://github.com/CareerNexus-Platform/CareerNexus-Frontend) · [Backend](https://github.com/CareerNexus-Platform/CareerNexus-Backend) · [Live Demo](https://careernexusio.vercel.app/) |
 | **Auto Auth** | Healthcare prior-authorization workflow dashboard featuring EHR prefill, multi-step forms, AI-assisted gap analysis, and real-time case status tracking. | `React 19` `Tailwind CSS` `Framer Motion` `FastAPI` | [Frontend](https://github.com/IntelliAgents-AutoAuth/frontend) · [Backend](https://github.com/IntelliAgents-AutoAuth/backend) |
-| **Developer Portfolio** | Personal portfolio site featuring interactive project case studies, responsive layouts, accessible motion preferences, and SEO metadata. | `React 19` `TypeScript` `Vite` `Cloudflare Workers` | [Repo](https://github.com/alluri-akshay/Portfolio) · [Live Site](https://alluri-akshay.vercel.app/) |
+| **Developer Portfolio** | Personal portfolio site featuring interactive project case studies, responsive layouts, accessible motion preferences, and SEO metadata. | `React 19` `TypeScript` `Vite` `Cloudflare Workers` | [Repo](https://github.com/alluri-akshay/Portfolio) · [Live Site](https://alluriakshay.me/) |
 | **Burger Hut** | Responsive food-ordering web app with dietary filters, persistent `localStorage` cart, clean routing, and a local Node.js demo API + admin view. | `React 19` `React Router` `Tailwind CSS` `Node.js` | [Repo](https://github.com/alluri-akshay/BurgerHut) · [Live Demo](https://burgerhut-gamma.vercel.app/) |
 | **Fake News Detection** | Django web application using deep learning ensemble models to classify news articles with word-level linguistic highlighting, prediction history, and admin monitoring. | `Python` `Django` `TensorFlow` `Keras` | [Repo](https://github.com/alluri-akshay/Fake-News) |
 
